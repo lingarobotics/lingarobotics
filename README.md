@@ -4,7 +4,7 @@ Final-year **Robotics & Automation Engineering** student with a **Minor in Compu
 
 I build software by understanding **problem constraints, data ownership, workload characteristics, and domain relationships** before selecting technologies. My work spans backend systems, AI-powered retrieval, educational software, and structured knowledge platforms.
 
-🌐 **Portfolio:** https://founder-portfolio.lgcsystems.xyz
+🌐 **Portfolio:** https://linga.engineer
 
 ---
 
@@ -29,7 +29,7 @@ Every project begins with the same engineering approach:
 
 A convention-over-configuration publishing platform where Markdown acts as the single source of truth, enabling automatic routing, metadata extraction, and dynamic content rendering through serverless APIs.
 
-🔗 https://learn-with-linga.lgcsystems.xyz
+🔗 https://insights.linga.engineer
 
 ---
 
@@ -131,6 +131,8 @@ The long-term LGC Systems roadmap includes:
 * Use AI to accelerate engineering—not replace engineering thinking.
 
 ---
+
+Contact: contact@linga.engineer
 
 📍 Chennai, Tamil Nadu, India
 
