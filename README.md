@@ -51,24 +51,6 @@ https://github.com/lingarobotics/ResultGrid
 
 ---
 
-## MathLogic *(In Progress)*
-
-A concept-centered mathematics learning platform using relational knowledge modeling, reusable learning workflows, and curriculum-independent concept mapping.
-
-Repository:
-https://github.com/lingarobotics/MathLogic
-
----
-
-## Codebase Insight *(In Progress)*
-
-A repository intelligence platform that combines reusable frontend content with user-state analytics to support guided software architecture exploration.
-
-Repository:
-https://github.com/lingarobotics/CodeBase-Insight
-
----
-
 # 💡 LGC Educational Platforms
 
 These projects focus on engineering learning, conceptual understanding, and professional development.
@@ -106,19 +88,6 @@ Communication training platform inspired by **Thirukkural**, helping students im
 * Domain-Driven Design
 * Database Design & Relational Modeling
 * Performance Measurement & Observability
-
----
-
-# 🚧 Future Projects
-
-The long-term LGC Systems roadmap includes:
-
-* LGC Govern AI
-* LGC Arbitration
-* AcadOS
-* Emergency Corridor System *(Final-Year Interdisciplinary Project)*
-* CivicProof
-* Know Your Rights
 
 ---
 
