@@ -4,6 +4,7 @@ Final-year **Robotics & Automation Engineering** student with a **Minor in Compu
 
 I develop software systems across backend engineering, AI-powered retrieval, knowledge platforms, and educational technology.
 
+![Portfolio Homepage](home-page-portfolio.png)
 🌐 **Portfolio:** [linga.engineer](https://linga.engineer)  
 📄 **Resume:** [View Resume](https://linga.engineer/resume)  
 💻 **GitHub:** [github.com/lingarobotics](https://github.com/lingarobotics)  
