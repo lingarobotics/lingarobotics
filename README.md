@@ -25,6 +25,7 @@ LGC Systems (Learn. Govern. Construct.) is my independent software engineering i
 ### 1. Learn With Linga
 
 **Insight-driven Engineering Knowledge Platform**
+![Insights Publishing Platform - Homepage](home-page-insights-website.png)
 
 [Live Platform](https://insights.linga.engineer) · [GitHub Repository](https://github.com/lingarobotics/learning-insights-lgc)
 
