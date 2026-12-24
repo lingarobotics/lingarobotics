@@ -6,7 +6,7 @@ I develop software systems across backend engineering, AI-powered retrieval, kno
 
 ![Portfolio Homepage](home-page-portfolio.png)
 🌐 **Portfolio:** [linga.engineer](https://linga.engineer)  
-📄 **Resume:** [View Resume](https://linga.engineer/resume)  
+📄 **Resume:** [View Resume](https://resume.linga.engineer/)  
 💻 **GitHub:** [github.com/lingarobotics](https://github.com/lingarobotics)  
 📧 **Contact:** contact@linga.engineer
 
